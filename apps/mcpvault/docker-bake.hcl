@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=npm depName=@bitbonsai/mcpvault
-  default = "0.18.6"
+  default = "0.18.9"
 }
 
 variable "SOURCE" {
