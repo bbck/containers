@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM ghcr.io/sparfenyuk/mcp-proxy:v0.15.2@sha256:814ab372fdb57c0055b59227f26dfbde9c086b619c937ddf4f3b9337c86b4a89
+FROM ghcr.io/sparfenyuk/mcp-proxy:v0.15.3@sha256:9bd93abe8e84f7d50b9abff27ff751bbd6cd3178b9aa0e9d4e7f02de898414bf
 ARG VERSION
 
 # Alpine 3.23 ships Node 24; npm is only needed for the install
